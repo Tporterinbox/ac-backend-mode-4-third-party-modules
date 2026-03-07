@@ -36,7 +36,7 @@ if (!month || month < 1 || month > 12) {
   process.exit(1);
 }
 
-// Shorter astrological sign function
+// astrological sign function
 function getAstroSign(month, day) {
   // Array of zodiac signs with the last day of the sign for each month
   const signs = [
